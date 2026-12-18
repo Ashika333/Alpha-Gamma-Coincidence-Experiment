@@ -2,10 +2,10 @@
 
 This repository contains the experimental reports, ROOT/C++ analysis codes, and plots from the **Alpha-Gamma Coincidence Experiment**, performed as part of the P445 Integrated Physics Open Lab (2026–2027 Odd Semester).
 
-The experiment investigates two aspects of nuclear radiation using an $\(^{241}\mathrm{Am}\)$ radioactive source:
+The experiment investigates two aspects of nuclear radiation using a $^{241}\mathrm{Am}$ radioactive source:
 
 1. The energy loss and range of alpha particles travelling through air.
-2. The time correlation between alpha particles and gamma photons emitted during the decay of \(^{241}\mathrm{Am}\), to estimate the lifetime of an excited nuclear state of \(^{237}\mathrm{Np}\).
+2. The time correlation between alpha particles and gamma photons emitted during the decay of $^{241}\mathrm{Am}$, to estimate the lifetime of an excited nuclear state of $^{237}\mathrm{Np}$.
 
 ---
 
@@ -17,7 +17,7 @@ Alpha particles are positively charged helium nuclei consisting of two protons a
 
 The energy loss depends on the distance travelled through the medium. By measuring the residual energy of alpha particles reaching a detector at different effective air distances, their range can be estimated.
 
-In this experiment, an \(^{241}\mathrm{Am}\) source and a silicon surface-barrier detector were placed inside a vacuum chamber. Instead of changing the physical separation between the source and detector, the separation was kept fixed at 3 cm and the pressure inside the chamber was varied.
+In this experiment, a $^{241}\mathrm{Am}$ source and a silicon surface-barrier detector were placed inside a vacuum chamber. Instead of changing the physical separation between the source and detector, the separation was kept fixed at 3 cm and the pressure inside the chamber was varied.
 
 Changing the pressure changes the number of air molecules between the source and detector, and hence the effective distance travelled by the alpha particles.
 
@@ -25,29 +25,29 @@ The effective distance was calculated using the pressure and temperature of the 
 
 ### 1.2 Alpha-Gamma Coincidence and Nuclear Lifetime
 
-The second part of the experiment investigates the nuclear decay of \(^{241}\mathrm{Am}\).
+The second part of the experiment investigates the nuclear decay of $^{241}\mathrm{Am}$.
 
-When \(^{241}\mathrm{Am}\) undergoes alpha decay, it can populate an excited state of the daughter nucleus \(^{237}\mathrm{Np}\). The excited nucleus subsequently de-excites by emitting a gamma photon. The 59.5 keV excited state of \(^{237}\mathrm{Np}\) has a reference half-life of approximately 67.2 ns.
+When $^{241}\mathrm{Am}$ undergoes alpha decay, it can populate an excited state of the daughter nucleus $^{237}\mathrm{Np}$. The excited nucleus subsequently de-excites by emitting a gamma photon. The 59.5 keV excited state of $^{237}\mathrm{Np}$ has a reference half-life of approximately 67.2 ns.
 
 The basic idea of alpha-gamma coincidence is to detect the alpha particle and the gamma photon associated with the same nuclear decay and measure the time difference between their detection signals.
 
-A silicon surface-barrier detector was used to detect alpha particles, while a 2-inch × 2-inch NaI scintillation detector was used to detect gamma photons.
+A silicon surface-barrier detector was used to detect alpha particles, while a 2-inch $\times$ 2-inch NaI scintillation detector was used to detect gamma photons.
 
 If the two signals are associated with the same decay sequence, their detection times contain information about the time spent by the daughter nucleus in its excited state.
 
 For an exponentially decaying nuclear state, the number of surviving excited nuclei follows
 
-\[
+$$
 N(t)=N(0)e^{-t/\tau},
-\]
+$$
 
-where \(\tau\) is the mean lifetime.
+where $\tau$ is the mean lifetime.
 
 The half-life is related to the mean lifetime by
 
-\[
+$$
 T_{1/2}=\tau\ln 2.
-\]
+$$
 
 Therefore, by selecting genuine alpha-gamma coincidence events and fitting their time-difference distribution with an exponential function, the lifetime and half-life of the excited nuclear state can be estimated.
 
@@ -59,7 +59,7 @@ Therefore, by selecting genuine alpha-gamma coincidence events and fitting their
 
 The alpha-particle range measurement used:
 
-- \(^{241}\mathrm{Am}\) radioactive source.
+- $^{241}\mathrm{Am}$ radioactive source.
 - Silicon surface-barrier detector.
 - Vacuum chamber and vacuum pump.
 - Vacuum gauge for pressure measurement.
@@ -72,7 +72,7 @@ The pressure was varied while maintaining a fixed source-to-detector separation.
 
 For the coincidence experiment, the setup consisted of:
 
-- \(^{241}\mathrm{Am}\) radioactive source.
+- $^{241}\mathrm{Am}$ radioactive source.
 - Silicon surface-barrier alpha detector.
 - NaI scintillation gamma detector.
 - Detector preamplifier and signal-processing electronics.
@@ -107,15 +107,15 @@ Gaussian fits to the pulse-height spectra were used to determine the peak positi
 
 The calibration equations obtained were
 
-\[
-E_\alpha = 7.63 V_\alpha \quad \text{MeV},
-\]
+$$
+E_\alpha=7.63V_\alpha\quad\mathrm{MeV},
+$$
 
-\[
-E_\gamma = 20.05 V_\gamma \quad \text{keV},
-\]
+$$
+E_\gamma=20.05V_\gamma\quad\mathrm{keV},
+$$
 
-where \(V_\alpha\) and \(V_\gamma\) are the corresponding measured pulse heights in volts.
+where $V_\alpha$ and $V_\gamma$ are the corresponding measured pulse heights in volts.
 
 ### 3.3 Event Selection and Alpha-Gamma Correlation
 
@@ -141,11 +141,11 @@ To reduce this effect, the dependence of the measured time difference on alpha a
 
 After event selection and time-walk correction, the time-difference distributions were constructed for the different timing methods.
 
-The exponential decay region of each distribution was fitted to estimate the mean lifetime \(\tau\). The half-life was then calculated using
+The exponential decay region of each distribution was fitted to estimate the mean lifetime $\tau$. The half-life was then calculated using
 
-\[
+$$
 T_{1/2}=\tau\ln 2.
-\]
+$$
 
 The results from the different timing methods were compared to investigate the effect of timing techniques and corrections on the lifetime measurement.
 
@@ -156,13 +156,13 @@ The results from the different timing methods were compared to investigate the e
 The main results obtained from the experiment are summarised below.
 
 | Measurement | Result |
-|---|---:|
-| Range of alpha particles in air at STP | \(2.61 \pm 0.01\) cm |
-| Alpha detector energy calibration | \(E_\alpha=7.63V_\alpha\) MeV |
-| Gamma detector energy calibration | \(E_\gamma=20.05V_\gamma\) keV |
-| Half-life using trigger timing | \(63 \pm 2\) ns |
-| Half-life using constant-fraction timing | \(82 \pm 3\) ns |
-| Reference half-life of the \(^{237}\mathrm{Np}\) excited state | \(67.2\) ns |
+|---|---|
+| Range of alpha particles in air at STP | $(2.61\pm0.01)\,\mathrm{cm}$ |
+| Alpha detector energy calibration | $E_\alpha=7.63V_\alpha$ MeV |
+| Gamma detector energy calibration | $E_\gamma=20.05V_\gamma$ keV |
+| Half-life using trigger timing | $(63\pm2)\,\mathrm{ns}$ |
+| Half-life using constant-fraction timing | $(82\pm3)\,\mathrm{ns}$ |
+| Reference half-life of the $^{237}\mathrm{Np}$ excited state | $67.2\,\mathrm{ns}$ |
 
 The trigger-timing result is closer to the reference half-life than the constant-fraction result.
 
@@ -222,44 +222,3 @@ Contains the main project report, supplementary material, and progress reports d
 
 ---
 
-## 6. Running the Analysis
-
-The analysis macros are written in C++ and use the ROOT data-analysis framework.
-
-**Requirements:**
-- ROOT installation with C++ support.
-- Recorded waveform CSV files.
-- Intermediate CSV files required by the analysis macros.
-
-The macros can be executed from a terminal using ROOT. For example:
-
-```bash
-root -l -b -q 'calibration_v2.C+'
-```
-
-The input and output paths are defined in the macros and should be updated according to the local data directory structure before execution.
-
-The analysis generally follows this sequence:
-
-1. Perform alpha and gamma energy calibration.
-2. Process the recorded coincidence waveforms.
-3. Apply event-selection cuts and construct energy-correlation heatmaps.
-4. Extract time differences using the different timing methods.
-5. Apply time-walk correction.
-6. Fit the corrected time-difference distributions to estimate the nuclear half-life.
-
-The required input data files must be available at the paths specified in the respective macros.
-
----
-
-## 7. References
-
-1. M. Vretenar, N. Erceg, and M. Karuza, “Energy-resolved coincidence counting using an FPGA for nuclear lifetime experiments,” *American Journal of Physics*, **87**, 997 (2019). [https://doi.org/10.1119/1.5122744](https://doi.org/10.1119/1.5122744).
-
-2. W. R. Leo, *Techniques for Nuclear and Particle Physics Experiments: A How-to Approach*, 2nd revised ed., Springer-Verlag, 1994.
-
----
-
-## Acknowledgements
-
-We acknowledge the support and guidance received during the P445 Integrated Physics Open Lab and the contributions of everyone who assisted with the experimental setup, data acquisition, and analysis.
