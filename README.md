@@ -2,7 +2,7 @@
 
 This repository contains the experimental reports, ROOT/C++ analysis codes, and plots from the **Alpha-Gamma Coincidence Experiment**, performed as part of the P445 Integrated Physics Open Lab (2026–2027 Odd Semester).
 
-The experiment investigates two aspects of nuclear radiation using an \(^{241}\mathrm{Am}\) radioactive source:
+The experiment investigates two aspects of nuclear radiation using an $\(^{241}\mathrm{Am}\)$ radioactive source:
 
 1. The energy loss and range of alpha particles travelling through air.
 2. The time correlation between alpha particles and gamma photons emitted during the decay of \(^{241}\mathrm{Am}\), to estimate the lifetime of an excited nuclear state of \(^{237}\mathrm{Np}\).
